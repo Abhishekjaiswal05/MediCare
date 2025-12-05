@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MediCare Hospital - Your Health, Our Priority. Quality healthcare services with expert doctors and modern facilities.">
+    <title>MediCare Hospital - Your Health, Our Priority</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="MediCare Logo">
+                <span>MediCare</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active" data-translate="home">Home</a></li>
+                <li><a href="services.html" data-translate="services">Services</a></li>
+                <li><a href="hospitals.html" data-translate="hospitals">Hospitals</a></li>
+                <li><a href="doctors.html" data-translate="doctors">Doctors</a></li>
+                <li><a href="booking.html" data-translate="booking">Booking</a></li>
+                <li><a href="history.html" data-translate="history">History</a></li>
+                <li><a href="contact.html" data-translate="contact">Contact</a></li>
+                <li><a href="login.html" class="guest-only" data-translate="login">Login</a></li>
+                <li><a href="#" id="logoutBtn" style="display:none;" data-translate="logout">Logout</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" title="Switch Language">
+                    <i class="fas fa-language"></i> हिंदी
+                </button>
+                <button class="theme-toggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-translate="heroTitle">Your Health Is Our Top Priority</h1>
+                <p data-translate="heroSubtitle">We provide quality healthcare services with experienced doctors and modern medical equipment. Your well-being is our commitment.</p>
+                <div class="hero-buttons">
+                    <a href="booking.html" class="btn btn-primary btn-lg">
+                        <i class="fas fa-calendar-check"></i> <span data-translate="bookAppointment">Book Appointment</span>
+                    </a>
+                    <a href="services.html" class="btn btn-secondary btn-lg">
+                        <i class="fas fa-info-circle"></i> <span data-translate="ourServices">Our Services</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-heartbeat"></i>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="emergency-box">
+            <div class="container">
+                <div class="emergency-content">
+                    <i class="fas fa-ambulance"></i>
+                    <div>
+                        <h3 data-translate="emergencyTitle">24/7 Emergency Services</h3>
+                        <p data-translate="emergencyDesc">Round the clock emergency care for critical conditions</p>
+                    </div>
+                </div>
+                <div class="emergency-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>1-800-MEDICARE</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-smile"></i>
+                    <div class="stat-number" data-target="15000">0</div>
+                    <div class="stat-label" data-translate="happyPatients">Happy Patients</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-user-md"></i>
+                    <div class="stat-number" data-target="250">0</div>
+                    <div class="stat-label" data-translate="expertDoctors">Expert Doctors</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-hospital-alt"></i>
+                    <div class="stat-number" data-target="6">0</div>
+                    <div class="stat-label" data-translate="hospitals">Hospitals</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-award"></i>
+                    <div class="stat-number" data-target="10">0</div>
+                    <div class="stat-label" data-translate="yearsExperience">Years Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-image-placeholder">
+                        <i class="fas fa-hospital"></i>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3 data-translate="welcomeTitle">Welcome to MediCare Hospital</h3>
+                    <p data-translate="welcomeDesc1">For over a decade, MediCare Hospital has been a beacon of hope and healing in our community. We combine cutting-edge medical technology with compassionate care to ensure every patient receives the best possible treatment.</p>
+                    <p data-translate="welcomeDesc2">Our team of dedicated healthcare professionals works tirelessly to provide comprehensive medical services, from routine check-ups to complex surgical procedures.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="emergencyCare">24/7 Emergency Care</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="modernEquipment">Modern Equipment</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="expertSpecialists">Expert Specialists</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-translate="affordableCare">Affordable Care</span>
+                        </div>
+                    </div>
+                    <a href="hospitals.html" class="btn btn-primary mt-20">
+                        <i class="fas fa-hospital"></i> <span data-translate="hospitals">View Our Hospitals</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section health-tips-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="healthTipsTitle">Health Tips & Awareness</h2>
+                <p data-translate="healthTipsSubtitle">Stay informed about your health with expert advice</p>
+                <div class="underline"></div>
+            </div>
+            <div class="health-tips-grid">
+                <div class="health-tip-card">
+                    <div class="health-tip-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 data-translate="tip1Title">Regular Health Checkups</h3>
+                    <p data-translate="tip1Desc">Get regular health checkups every 6 months to detect any health issues early and maintain good health.</p>
+                </div>
+                <div class="health-tip-card">
+                    <div class="health-tip-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3 data-translate="tip2Title">Stay Hydrated</h3>
+                    <p data-translate="tip2Desc">Drink at least 8 glasses of water daily to keep your body hydrated and maintain proper organ function.</p>
+                </div>
+                <div class="health-tip-card">
+                    <div class="health-tip-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3 data-translate="tip3Title">Exercise Daily</h3>
+                    <p data-translate="tip3Desc">At least 30 minutes of exercise daily helps maintain healthy weight and reduces risk of chronic diseases.</p>
+                </div>
+                <div class="health-tip-card">
+                    <div class="health-tip-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3 data-translate="tip4Title">Balanced Diet</h3>
+                    <p data-translate="tip4Desc">Eat a balanced diet rich in fruits, vegetables, whole grains, and lean proteins for optimal health.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="testimonialsTitle">What Our Patients Say</h2>
+                <p data-translate="testimonialsSubtitle">Real stories from real patients about their experience at MediCare</p>
+                <div class="underline"></div>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"The care I received at MediCare was exceptional. The doctors were knowledgeable, the staff was friendly, and the facilities were top-notch. I couldn't have asked for better treatment."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Jennifer Smith</h4>
+                                <span>Heart Surgery Patient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"From the moment I walked in, I felt cared for. The emergency team responded quickly and professionally. They saved my life. I am forever grateful to the MediCare family."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Michael Johnson</h4>
+                                <span>Emergency Care Patient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p>"The pediatric department is amazing! Dr. Williams and her team made my daughter feel comfortable and safe. They explained everything clearly and provided excellent care."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Davis</h4>
+                                <span>Parent of Pediatric Patient</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots">
+                <span class="slider-dot active"></span>
+                <span class="slider-dot"></span>
+                <span class="slider-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/logo.png" alt="MediCare Logo">
+                        <span>MediCare</span>
+                    </a>
+                    <p data-translate="footerAbout">MediCare Hospital is committed to providing exceptional healthcare services to our community. With state-of-the-art facilities and compassionate staff, we ensure every patient receives the care they deserve.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="home">Home</a></li>
+                        <li><a href="services.html" data-translate="services">Services</a></li>
+                        <li><a href="hospitals.html" data-translate="hospitals">Hospitals</a></li>
+                        <li><a href="doctors.html" data-translate="doctors">Doctors</a></li>
+                        <li><a href="contact.html" data-translate="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="services">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Cardiology</a></li>
+                        <li><a href="services.html">Neurology</a></li>
+                        <li><a href="services.html">Dentistry</a></li>
+                        <li><a href="services.html">Laboratory</a></li>
+                        <li><a href="services.html">Emergency</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="contactInfo">Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Healthcare Blvd, Medical City, MC 12345</p>
+                        <p><i class="fas fa-phone"></i> 1-800-MEDICARE</p>
+                        <p><i class="fas fa-envelope"></i> info@medicare.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 8AM - 8PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="copyright">&copy; 2024 MediCare Hospital. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet our expert doctors at MediCare Hospital - Specialists in Cardiology, Neurology, Dentistry, and more.">
+    <title>Our Doctors - MediCare Hospital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="MediCare Logo">
+                <span>MediCare</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-translate="home">Home</a></li>
+                <li><a href="services.html" data-translate="services">Services</a></li>
+                <li><a href="hospitals.html" data-translate="hospitals">Hospitals</a></li>
+                <li><a href="doctors.html" class="active" data-translate="doctors">Doctors</a></li>
+                <li><a href="booking.html" data-translate="booking">Booking</a></li>
+                <li><a href="history.html" data-translate="history">History</a></li>
+                <li><a href="contact.html" data-translate="contact">Contact</a></li>
+                <li><a href="login.html" class="guest-only" data-translate="login">Login</a></li>
+                <li><a href="#" id="logoutBtn" style="display:none;" data-translate="logout">Logout</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" title="Switch Language">
+                    <i class="fas fa-language"></i> हिंदी
+                </button>
+                <button class="theme-toggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-title">
+        <div class="container">
+            <h1 data-translate="doctorsPageTitle">Our Doctors</h1>
+            <p data-translate="doctorsPageSubtitle">Meet our team of experienced medical professionals</p>
+            <div class="breadcrumb">
+                <a href="index.html" data-translate="home">Home</a>
+                <span>/</span>
+                <span data-translate="doctors">Doctors</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="expertTeamTitle">Expert Medical Team</h2>
+                <p data-translate="expertTeamSubtitle">Our doctors are highly qualified specialists dedicated to providing excellent care</p>
+                <div class="underline"></div>
+            </div>
+
+            <div class="doctors-filter">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="doctorSearch" data-translate-placeholder="searchPlaceholder" placeholder="Search by name or specialty...">
+                </div>
+                <select class="filter-select" id="specialtyFilter">
+                    <option value="" data-translate="allSpecialties">All Specialties</option>
+                    <option value="Cardiology">Cardiology</option>
+                    <option value="Neurology">Neurology</option>
+                    <option value="Dentistry">Dentistry</option>
+                    <option value="Orthopedics">Orthopedics</option>
+                    <option value="Gynecology">Gynecology</option>
+                    <option value="Pediatrics">Pediatrics</option>
+                    <option value="Eye Care">Eye Care</option>
+                    <option value="Emergency Care">Emergency Care</option>
+                    <option value="Dermatology">Dermatology</option>
+                </select>
+            </div>
+
+            <div class="doctors-grid" id="doctorsGrid">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/logo.png" alt="MediCare Logo">
+                        <span>MediCare</span>
+                    </a>
+                    <p data-translate="footerAbout">MediCare Hospital is committed to providing exceptional healthcare services to our community.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="home">Home</a></li>
+                        <li><a href="services.html" data-translate="services">Services</a></li>
+                        <li><a href="hospitals.html" data-translate="hospitals">Hospitals</a></li>
+                        <li><a href="doctors.html" data-translate="doctors">Doctors</a></li>
+                        <li><a href="contact.html" data-translate="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="services">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Cardiology</a></li>
+                        <li><a href="services.html">Neurology</a></li>
+                        <li><a href="services.html">Dentistry</a></li>
+                        <li><a href="services.html">Laboratory</a></li>
+                        <li><a href="services.html">Emergency</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="contactInfo">Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Healthcare Blvd, Medical City</p>
+                        <p><i class="fas fa-phone"></i> 1-800-MEDICARE</p>
+                        <p><i class="fas fa-envelope"></i> info@medicare.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 8AM - 8PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="copyright">&copy; 2024 MediCare Hospital. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment at MediCare Hospital - Easy online booking for consultations and medical services.">
+    <title>Book Appointment - MediCare Hospital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.png" alt="MediCare Logo">
+                <span>MediCare</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" data-translate="home">Home</a></li>
+                <li><a href="services.html" data-translate="services">Services</a></li>
+                <li><a href="hospitals.html" data-translate="hospitals">Hospitals</a></li>
+                <li><a href="doctors.html" data-translate="doctors">Doctors</a></li>
+                <li><a href="booking.html" class="active" data-translate="booking">Booking</a></li>
+                <li><a href="history.html" data-translate="history">History</a></li>
+                <li><a href="contact.html" data-translate="contact">Contact</a></li>
+                <li><a href="login.html" class="guest-only" data-translate="login">Login</a></li>
+                <li><a href="#" id="logoutBtn" style="display:none;" data-translate="logout">Logout</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" title="Switch Language">
+                    <i class="fas fa-language"></i> हिंदी
+                </button>
+                <button class="theme-toggle" title="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-title">
+        <div class="container">
+            <h1 data-translate="bookingPageTitle">Book Appointment</h1>
+            <p data-translate="bookingPageSubtitle">Schedule your visit with our expert doctors</p>
+            <div class="breadcrumb">
+                <a href="index.html" data-translate="home">Home</a>
+                <span>/</span>
+                <span data-translate="booking">Booking</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section booking-section">
+        <div class="container">
+            <div class="booking-container">
+                <div class="booking-info">
+                    <h3 data-translate="whyChoose">Why Choose MediCare?</h3>
+                    <p data-translate="whyChooseDesc">Experience world-class healthcare with our team of expert doctors and state-of-the-art facilities. We're committed to providing you with the best medical care possible.</p>
+                    <div class="booking-features">
+                        <div class="booking-feature">
+                            <i class="fas fa-calendar-check"></i>
+                            <span data-translate="easyBooking">Easy online booking</span>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-clock"></i>
+                            <span data-translate="flexibleTimes">Flexible appointment times</span>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-user-md"></i>
+                            <span data-translate="expertSpecialistsFeature">Expert specialists</span>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-hospital"></i>
+                            <span data-translate="modernFacilities">Modern facilities</span>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span data-translate="safeSecure">Safe & secure</span>
+                        </div>
+                        <div class="booking-feature">
+                            <i class="fas fa-headset"></i>
+                            <span data-translate="support247">24/7 Support</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="booking-form booking-form-enhanced">
+                    <h3 style="margin-bottom: 25px; color: var(--text-dark);" data-translate="scheduleAppointment">Schedule Your Appointment</h3>
+                    <form id="bookingForm">
+                        <div class="form-section-title">
+                            <i class="fas fa-user"></i> Patient Information
+                        </div>
+                        <div class="form-group">
+                            <label for="patientName" data-translate="patientName">Patient Name *</label>
+                            <input type="text" id="patientName" placeholder="Enter your full name">
+                            <span class="error">Patient name is required</span>
+                        </div>
+                        
+                        <div class="form-section-title">
+                            <i class="fas fa-hospital"></i> Hospital & Health Condition
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="hospital" data-translate="selectHospitalLabel">Select Hospital *</label>
+                                <select id="hospital">
+                                    <option value="">Choose a hospital</option>
+                                </select>
+                                <span class="error">Please select a hospital</span>
+                            </div>
+                            <div class="form-group disease-select">
+                                <label for="disease" data-translate="selectDisease">Select Health Condition *</label>
+                                <select id="disease">
+                                    <option value="">Choose your condition</option>
+                                </select>
+                                <span class="error">Please select a condition</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section-title">
+                            <i class="fas fa-calendar-alt"></i> Appointment Schedule
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentDate" data-translate="appointmentDate">Appointment Date *</label>
+                                <input type="date" id="appointmentDate">
+                                <span class="error">Please select a date</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="appointmentTime" data-translate="appointmentTime">Preferred Time Slot *</label>
+                                <select id="appointmentTime">
+                                    <option value="">Select time slot</option>
+                                </select>
+                                <span class="error">Please select a time</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-section-title">
+                            <i class="fas fa-address-card"></i> Contact Details
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone" data-translate="phoneNumber">Phone Number *</label>
+                                <input type="tel" id="phone" placeholder="Enter your phone number">
+                                <span class="error">Phone number is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="address" data-translate="address">Address *</label>
+                                <input type="text" id="address" placeholder="Enter your address">
+                                <span class="error">Address is required</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="notes" data-translate="additionalNotes">Additional Notes (Optional)</label>
+                            <textarea id="notes" rows="3" placeholder="Any additional information about your condition..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">
+                            <i class="fas fa-calendar-check"></i> <span data-translate="bookNow">Book Appointment</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">
+                        <img src="assets/images/logo.png" alt="MediCare Logo">
+                        <span>MediCare</span>
+                    </a>
+                    <p data-translate="footerAbout">MediCare Hospital is committed to providing exceptional healthcare services to our community.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="quickLinks">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-translate="home">Home</a></li>
+                        <li><a href="services.html" data-translate="services">Services</a></li>
+                        <li><a href="hospitals.html" data-translate="hospitals">Hospitals</a></li>
+                        <li><a href="doctors.html" data-translate="doctors">Doctors</a></li>
+                        <li><a href="contact.html" data-translate="contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="services">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Cardiology</a></li>
+                        <li><a href="services.html">Neurology</a></li>
+                        <li><a href="services.html">Dentistry</a></li>
+                        <li><a href="services.html">Laboratory</a></li>
+                        <li><a href="services.html">Emergency</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4 data-translate="contactInfo">Contact Info</h4>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Healthcare Blvd, Medical City</p>
+                        <p><i class="fas fa-phone"></i> 1-800-MEDICARE</p>
+                        <p><i class="fas fa-envelope"></i> info@medicare.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 8AM - 8PM</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="copyright">&copy; 2024 MediCare Hospital. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
